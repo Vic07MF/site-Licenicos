@@ -59,7 +59,7 @@ const pecasData = {
     1: {
         titulo: 'Cala Boca já Morreu',
         ano: 2025,
-        sinopse: 'A clássica história de amor de Shakespeare ganha vida em nossa interpretação moderna. Dois jovens de famílias rivais desafiam o destino em nome do amor verdadeiro.',
+        sinopse: 'sinopse curta',
         elenco: [
             'Alicia (Suicida)',
             'Angelina (Dona do Boteco)',
@@ -104,7 +104,7 @@ const pecasData = {
     2: {
         titulo: 'A Megera (In)Domada',
         ano: 2024,
-        sinopse: 'Uma viagem mágica pelo mundo fantástico de Lewis Carroll. Alice cai na toca do coelho e descobre um universo de personagens excêntricos e aventuras surreais.',
+        sinopse: 'sinopse curta',
         elenco: [
             'Alicia & Larissa (Matilde)',
             'Ana Laura (Bianca)',
@@ -142,7 +142,7 @@ const pecasData = {
     3: {
         titulo: 'A Tela e a Cela',
         ano: 2023,
-        sinopse: 'A obra-prima de Ariano Suassuna ganha o palco com humor e crítica social. João Grilo e Chicó enfrentam situações hilárias no sertão nordestino.',
+        sinopse: 'sinopse curta',
         elenco: [
             'Ana Julia (Rosa)',
             'Angelina',
@@ -187,9 +187,9 @@ fotos: [
         ]
     },
     4: {
-        titulo: 'Sonho de Uma Noite de Verão',
-        ano: 2020,
-        sinopse: 'A comédia romântica de Shakespeare transporta o público para uma floresta encantada, onde fadas, amantes e artesãos se encontram em uma noite mágica.',
+        titulo: 'Verissímo, os Coisa Parecida',
+        ano: 2022,
+        sinopse: 'sinopse curta',
         elenco: ['Amanda Rocha (Titânia)', 'Gabriel Lima (Oberon)', 'Fernanda Silva (Puck)', 'Thiago Costa (Bottom)'],
         fotos: [
             '/placeholder.svg?height=300&width=400',
