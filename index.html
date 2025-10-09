@@ -40,7 +40,7 @@
             <h1 class="hero-title">Grupo de Teatro da Etec João Belarmino</h1>
             <p class="hero-subtitle">Transformando vidas através da arte desde 2022</p>
             <div class="hero-buttons">
-                <a href="#sobre" class="btn btn-primary">Conheça o grupo</a>
+                <a href="#sobre" class="btn btn-secondary">Conheça o grupo</a>
                 <a href="#participar" class="btn btn-secondary">Participe</a>
                 <a href="#pecas" class="btn btn-secondary">Nossas peças</a>
             </div>
@@ -73,7 +73,7 @@
                     <p>Porque no palco dos Licênicos, cada aluno é protagonista da própria história.</p>
                 </div>
                 <div class="sobre-image">
-                    <img src="/assets/galeria/teste.jpg" alt="Grupo de teatro">
+                    <img src="assets/galeria/teste.jpg" alt="Grupo de teatro">
                 </div>
             </div>
 
@@ -256,13 +256,13 @@
 
                 <div class="peca-card" data-peca="4">
                     <div class="peca-image">
-                        <img src="/placeholder.svg?height=400&width=300" alt="Verissímo, os Coisa Parecida">
+                        <img src="/placeholder.svg?height=400&width=300" alt="Verissímo, Ou Coisa Parecida">
                         <div class="peca-overlay">
                             <button class="btn-ver-mais">Ver Detalhes</button>
                         </div>
                     </div>
                     <div class="peca-info">
-                        <h3>Verissímo, os Coisa Parecida</h3>
+                        <h3>Verissímo, Ou Coisa Parecida</h3>
                         <span class="peca-ano">2022</span>
                     </div>
                 </div>
@@ -487,41 +487,52 @@
             Quer saber mais sobre o grupo, assistir às apresentações ou participar dos Licênicos?<br>
             Entre em contato com a gente pelo nosso Instagram oficial!
         </p>
+
         <div class="contato-content" style="display: block;">
-            <div class="contato-info" style="margin-bottom: 40px;">
-                <div class="info-item" style="align-items: center;">
-                    <div class="info-icon" style="font-size:2.5rem;">
-                        <img src="assets/icons/insta.svg" alt="Instagram" style="height:40px; width:40px;">
-                    </div>
-                    <div>
-                        <h3>Siga e mande mensagem:</h3>
-                        <p>
-                            <a href="https://instagram.com/licenicos" target="_blank" class="social-link" style="font-size:1.3rem; font-weight:bold;">
-                                @licenicos
-                            </a>
-                        </p>
-                        <p>Acompanhe nossos bastidores, novidades e próximas apresentações por lá!</p>
-                    </div>
+            <!-- Instagram -->
+            <div class="info-item" style="align-items: center; margin-bottom: 40px;">
+                <div class="info-icon" style="font-size:2.5rem;">
+                    <img src="assets/icons/insta.svg" alt="Instagram" style="height:40px; width:40px;">
                 </div>
-                <div class="info-item" style="align-items: center;">
-                    <div class="info-icon" style="font-size:2.5rem;">
-                        <img src="assets/icons/local.svg" alt="Instagram" style="height:40px; width:40px;">
-                    </div>
-                    <div>
-                        <h3>Localização</h3>
-                        <p>Etec João Belarmino – Amparo, SP</p>
-                    </div>
+                <div>
+                    <h3>Siga e mande mensagem:</h3>
+                    <p>
+                        <a href="https://instagram.com/licenicos" target="_blank" class="social-link" style="font-size:1.3rem; font-weight:bold;">
+                            @licenicos
+                        </a>
+                    </p>
+                    <p>Acompanhe nossos bastidores, novidades e próximas apresentações por lá!</p>
                 </div>
             </div>
-            <!-- Feed do Instagram integrado -->
-            <div class="instagram-feed" style="max-width:600px; margin:0 auto;">
-                <iframe src="https://cdn.lightwidget.com/widgets/xxxxxxxxxxxx.html" 
-                        scrolling="no" allowtransparency="true" class="lightwidget-widget" 
-                        style="width:100%;border:0;overflow:hidden;" width="100%" height="400"></iframe>
+
+            <!-- ======== FEED DO INSTAGRAM ======== -->
+            <section class="instagram-section" style="text-align:center; margin-bottom: 50px;">
+                <!--
+                <h3>Nosso Instagram 📸</h3>
+                <p class="descricao-insta">Acompanhe os bastidores, ensaios e momentos marcantes do grupo Licênicos!</p>
+                -->
+                
+                <!-- Container do feed -->
+                <ul class="juicer-feed" data-feed-id="licenicos" data-per="6"></ul>
+                
+                <!-- Script do Juicer -->
+                <script type="text/javascript" src="https://www.juicer.io/embed/licenicos/embed-code.js" async defer></script>
+                </section>
+
+            <!-- Localização -->
+            <div class="info-item" style="align-items: center;">
+                <div class="info-icon" style="font-size:2.5rem;">
+                    <img src="assets/icons/local.svg" alt="Localização" style="height:40px; width:40px;">
+                </div>
+                <div>
+                    <h3>Localização</h3>
+                    <p>Etec João Belarmino – Amparo, SP</p>
+                </div>
             </div>
         </div>
     </div>
 </section>
+
 
     <!--Footer -->
     <footer class="footer">

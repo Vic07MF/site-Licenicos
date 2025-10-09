@@ -187,10 +187,10 @@ fotos: [
         ]
     },
     4: {
-        titulo: 'Verissímo, os Coisa Parecida',
+        titulo: 'Verissímo, Ou Coisa Parecida',
         ano: 2022,
         sinopse: 'sinopse curta',
-        elenco: ['Amanda Rocha (Titânia)', 'Gabriel Lima (Oberon)', 'Fernanda Silva (Puck)', 'Thiago Costa (Bottom)'],
+        elenco: [''],
         fotos: [
             '/placeholder.svg?height=300&width=400',
             '/placeholder.svg?height=300&width=400',

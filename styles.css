@@ -6,11 +6,11 @@
 }
 
 :root {
-    --primary: #AC3322;
+    --primary: #8c8846;
     --primary-dark: #AC3322;
-    --secondary: #E99F26;
+    --secondary: #d9831a;
     --accent: #e6c578;
-    --dark: #AC3322;
+    --dark: #bf5b04;
     --light: #f8f9fa;
     --gray: #e6c578;
     --white: #ffffff;
@@ -133,6 +133,7 @@ body {
     font-size: 4rem;
     font-weight: bold;
     margin-bottom: 20px;
+    color: var(--primary-dark);
 }
 
 .hero-subtitle {
@@ -168,7 +169,7 @@ body {
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px #e6c578;
+    box-shadow: 0 8px 20px var(--primary);
 }
 
 .btn-secondary {
@@ -178,8 +179,8 @@ body {
 }
 
 .btn-secondary:hover {
-    background: var(--accent);
-    color: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px var(--primary);
 }
 
 .scroll-indicator {
@@ -352,7 +353,7 @@ body {
 }
 
 .funcao-card h3 {
-    color: var(--primary);
+    color: var(--primary-dark);
     font-size: 1.5rem;
     margin-bottom: 15px;
 }
@@ -410,8 +411,9 @@ body {
 }
 
 .depoimento-card {
-    background: var(--gradient);
-    color: var(--white);
+    background: var(--white);
+    border-color: #AC3322;
+    color: var(--primary-dark);
     padding: 30px;
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
@@ -427,7 +429,7 @@ body {
     display: block;
     text-align: right;
     font-weight: bold;
-    color: var(--white);
+    color: var(--accent);
 }
 
 /* Peças Section */
@@ -830,7 +832,7 @@ body {
 
 /* Footer */
 .footer {
-    background: var(--dark);
+    background: var(--primary-dark);
     color: var(--white);
     padding: 60px 0 20px;
 }
@@ -843,7 +845,7 @@ body {
 }
 
 .footer-section h3 {
-    color: var(--secondary);
+    color: var(--accent);
     margin-bottom: 20px;
 }
 
@@ -860,7 +862,7 @@ body {
 }
 
 .footer-social a:hover {
-    color: var(--secondary);
+    color: var(--accent);
 }
 
 .footer-links {
@@ -889,7 +891,7 @@ body {
 
 .footer-credits {
     margin-top: 10px;
-    color: var(--secondary);
+    color: var(--accent);
 }
 
 /* Animations */
@@ -1013,3 +1015,39 @@ body {
     grid-template-columns: 1fr; /* fica uma coluna só */
   }
 }
+
+.instagram-section {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 800px;
+}
+
+.juicer-feed {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+/* Esconde cabeçalho, rodapé e legendas */
+.juicer-feed .j-prompt,
+.juicer-feed .referral,
+.juicer-feed .j-text,
+.juicer-feed .j-meta {
+  display: none !important;
+}
+
+/* Ajusta espaçamento dos posts */
+.juicer-feed .j-post {
+  width: 230px !important;
+  margin: 10px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Exibe posts em uma grade responsiva */
+.juicer-feed ul {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 15px;
+  justify-content: center;
+}
+
