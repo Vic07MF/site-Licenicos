@@ -34,6 +34,3 @@ O design foi desenvolvido com foco em:
 - Identidade cultural
 - Experiência do usuário (UX)
 - Organização visual dos conteúdos
-
-npm install
-npm run dev
